@@ -1,15 +1,15 @@
 schema_version: 1
 
 context:
-  version: "0.4.2"
+  version: "0.5.1"
 
 package:
   name: szl-nemo
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/s/szl-nemo/szl_nemo-0.4.2.tar.gz
-  sha256: b46c09e105975905035502a0f122afb6ee67955227c25a5e287e9767dd81606e
+  url: https://pypi.org/packages/source/s/szl-nemo/szl_nemo-${{ version }}.tar.gz
+  sha256: 8ba62ca2e49e8ae879182b3a87ce7325650eca8ecb75f496da02fa8e1da2b768
 
 build:
   noarch: python
